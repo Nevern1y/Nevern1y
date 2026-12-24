@@ -22,7 +22,6 @@
   &nbsp;/&nbsp;
   <a href="https://github.com/Nevern1y/aral-saxaul-ai"><code>Aral Saxaul AI</code></a>
   &nbsp;/&nbsp;
-  <a href="https://github.com/Nevern1y/forum-app"><code>Forum App</code></a>
 </p>
 
 <sub><samp>Built from self-contained SVGs. Public contribution data refreshes every day.</samp></sub>
