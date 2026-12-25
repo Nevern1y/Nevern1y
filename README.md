@@ -5,7 +5,7 @@
 
 <p align="center">
   I build tools for local AI and tune CUDA kernels for consumer GPUs.
-  &nbsp; <a href="https://www.linkedin.com/in/islamkussainov/"><strong>LinkedIn ↗</strong></a>
+  &nbsp; <a href="https://www.linkedin.com/in/islamkussainov/"><strong>LinkedIn</strong></a>
 </p>
 
 <a href="https://github.com/Nevern1y/Basalt-Ampere-Next">
@@ -29,4 +29,4 @@
   </picture>
 </a>
 
-<img width="100%" src="./contrib-heatmap.svg" alt="Public contributions over the past year. Each star is one day; brighter stars mean more contributions.">
+<img width="100%" src="./assets/stars.svg" alt="Public contributions over the past year. Each star is one day; brighter stars mean more contributions.">

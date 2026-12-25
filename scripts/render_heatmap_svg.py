@@ -13,7 +13,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_INPUT = ROOT / "data" / "contributions.json"
-DEFAULT_OUTPUT = ROOT / "contrib-heatmap.svg"
+DEFAULT_OUTPUT = ROOT / "assets" / "stars.svg"
 PITCH = 15
 STARS = (
     (1.4, "#444"),

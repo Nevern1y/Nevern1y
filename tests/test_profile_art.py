@@ -113,7 +113,7 @@ class ContributionDataTests(unittest.TestCase):
             self.assertEqual(root.findtext("{*}circle/{*}title"), "2026-07-12: 0 contributions")
 
     def test_generated_artifacts_are_valid(self) -> None:
-        ET.parse(ROOT / "contrib-heatmap.svg")
+        ET.parse(ROOT / "assets" / "stars.svg")
         payload = json.loads(
             (ROOT / "data" / "contributions.json").read_text(encoding="utf-8")
         )
