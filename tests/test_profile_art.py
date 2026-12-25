@@ -11,8 +11,6 @@ from scripts.fetch_contributions import (
     parse_contributions,
     validate_calendar,
 )
-from scripts.make_ascii_svg import build_svg as build_ascii_svg
-from scripts.make_info_card import build_svg as build_info_svg
 from scripts.render_heatmap_svg import build_svg
 
 
@@ -97,28 +95,25 @@ class ContributionDataTests(unittest.TestCase):
         root = ET.fromstring(build_svg(payload, static=True))
         self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
 
-    def test_animated_art_has_visible_static_fallbacks(self) -> None:
-        ascii_svg = build_ascii_svg([" " * 72])
-        info_svg = build_info_svg()
-        payload = {
-            "username": "Nevern1y",
-            "days": [
-                {"date": "2026-07-12", "count": 0, "level": 0},
-                {"date": "2026-07-13", "count": 2, "level": 1},
-            ],
-        }
-        payload["stats"] = calculate_stats(payload["days"])
-        heatmap_svg = build_svg(payload)
-        self.assertIn('class="reveal-clip"', ascii_svg)
-        self.assertIn('width="334"', ascii_svg)
-        self.assertIn('<set attributeName="width" to="0"', ascii_svg)
-        self.assertNotIn('class="motion" opacity="0"', info_svg)
-        self.assertNotIn('class="motion" opacity="0"', heatmap_svg)
+    def test_tied_peaks_remain_visible_without_animation(self) -> None:
+        days = [
+            {"date": "2026-07-11", "count": 7, "level": 4},
+            {"date": "2026-07-12", "count": 0, "level": 0},
+            {"date": "2026-07-13", "count": 7, "level": 4},
+        ]
+        payload = {"days": days, "stats": calculate_stats(days)}
+        for static in (True, False):
+            root = ET.fromstring(build_svg(payload, static=static))
+            peaks = root.findall("{*}path")
+            self.assertEqual(
+                [star.findtext("{*}title") for star in peaks],
+                ["2026-07-11: 7 contributions", "2026-07-13: 7 contributions"],
+            )
+            self.assertTrue(all(star.get("opacity", "1") == "1" for star in peaks))
+            self.assertEqual(root.findtext("{*}circle/{*}title"), "2026-07-12: 0 contributions")
 
     def test_generated_artifacts_are_valid(self) -> None:
-        for filename in ("avi-ascii.svg", "info-card.svg", "contrib-heatmap.svg"):
-            with self.subTest(filename=filename):
-                ET.parse(ROOT / filename)
+        ET.parse(ROOT / "contrib-heatmap.svg")
         payload = json.loads(
             (ROOT / "data" / "contributions.json").read_text(encoding="utf-8")
         )

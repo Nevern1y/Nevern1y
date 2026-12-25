@@ -1,29 +1,32 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/horizon-small.webp">
+  <img width="100%" src="./assets/horizon.webp" alt="WTY — CUDA and developer tools">
+</picture>
 
-<h3><samp>nevern1y@github:~$ ./activity --year</samp></h3>
-
-<img src="./contrib-heatmap.svg" width="860" alt="Nevern1y's contribution activity for the last year" />
-
-<br><br>
-
-<h3><samp>nevern1y@github:~$ whoami</samp></h3>
-
-<table>
-  <tr>
-    <td valign="top" align="center"><img src="./avi-ascii.svg" width="360" alt="Animated ASCII portrait of Islam Kusainov" /></td>
-    <td valign="top" align="center"><img src="./info-card.svg" width="500" alt="Terminal-style profile card for Islam Kusainov" /></td>
-  </tr>
-</table>
-
-<br>
-
-<p>
-  <a href="https://github.com/Nevern1y/gemmajudge"><code>GemmaJudge</code></a>
-  &nbsp;/&nbsp;
-  <a href="https://github.com/Nevern1y/aral-saxaul-ai"><code>Aral Saxaul AI</code></a>
-  &nbsp;/&nbsp;
+<p align="center">
+  I build tools for local AI and tune CUDA kernels for consumer GPUs.
+  &nbsp; <a href="https://www.linkedin.com/in/islamkussainov/"><strong>LinkedIn ↗</strong></a>
 </p>
 
-<sub><samp>Built from self-contained SVGs. Public contribution data refreshes every day.</samp></sub>
+<a href="https://github.com/Nevern1y/Basalt-Ampere-Next">
+  <picture>
+    <source media="(max-width: 767px)" srcset="./assets/basalt-small.webp">
+    <img width="100%" src="./assets/basalt.webp" alt="Basalt Ampere Next — Run large language models that don’t fit in VRAM. C++ and CUDA.">
+  </picture>
+</a>
 
-</div>
+<a href="https://github.com/Nevern1y/windows-component-harness">
+  <picture>
+    <source media="(max-width: 767px)" srcset="./assets/reforge-small.webp">
+    <img width="100%" src="./assets/reforge.webp" alt="Reforge — Rebuild your dev setup on another Windows PC. Rust.">
+  </picture>
+</a>
+
+<a href="https://github.com/Nevern1y/harness-medic">
+  <picture>
+    <source media="(max-width: 767px)" srcset="./assets/medic-small.webp">
+    <img width="100%" src="./assets/medic.webp" alt="Harness Medic — See which configs your coding agent loads. TypeScript and Node.js.">
+  </picture>
+</a>
+
+<img width="100%" src="./contrib-heatmap.svg" alt="Public contributions over the past year. Each star is one day; brighter stars mean more contributions.">
