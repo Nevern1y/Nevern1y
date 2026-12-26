@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 194" role="img" aria-labelledby="title desc">
-<title id="title">471 public contributions</title>
-<desc id="desc">2025-12-21 to 2026-12-25. Each column is a week, starting on Sunday. Brighter stars indicate more contributions.</desc>
+<title id="title">475 public contributions</title>
+<desc id="desc">2025-12-21 to 2026-12-26. Each column is a week, starting on Sunday. Brighter stars indicate more contributions.</desc>
 <rect width="900" height="194" rx="13" fill="#0b0b0b"/>
 <g fill="#ddd" font-family="Consolas, monospace" font-size="14">
 <text x="46" y="39" letter-spacing="1.5">PUBLIC ACTIVITY</text>
-<text x="854" y="39" text-anchor="end">471 contributions  /  99 active days</text>
+<text x="854" y="39" text-anchor="end">475 contributions  /  100 active days</text>
 </g>
 <style>
           @media (prefers-reduced-motion: no-preference) {
@@ -381,5 +381,6 @@
 <circle cx="840.0" cy="104" r="2.2" fill="#888"><title>2026-12-22: 2 contributions</title></circle>
 <circle cx="840.0" cy="119" r="1.4" fill="#444"><title>2026-12-23: 0 contributions</title></circle>
 <circle cx="840.0" cy="134" r="4.2" fill="#fff"><title>2026-12-24: 14 contributions</title></circle>
-<circle cx="840.0" cy="149" r="2.2" fill="#888"><title>2026-12-25: 3 contributions</title></circle>
+<circle cx="840.0" cy="149" r="2.8" fill="#aaa"><title>2026-12-25: 5 contributions</title></circle>
+<circle cx="840.0" cy="164" r="2.2" fill="#888"><title>2026-12-26: 2 contributions</title></circle>
 </svg>
